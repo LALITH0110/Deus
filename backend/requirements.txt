@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sympy
+kyber-py
+aiosqlite
+openai
+python-dotenv
+aiohttp
